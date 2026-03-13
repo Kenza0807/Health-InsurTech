@@ -1,0 +1,23 @@
+# Secrets et configuration locale
+.streamlit/secrets.toml
+
+# Données personnelles (RGPD)
+data/raw/
+data/processed/
+data/estimations.csv
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Modèles sérialisés (trop lourds pour git)
+models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
