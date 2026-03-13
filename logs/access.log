@@ -1,0 +1,46 @@
+2026-03-13 11:32:56 | INFO | USER=admin | ACTION=LOGIN | Authentification réussie
+2026-03-13 11:34:02 | INFO | USER=admin | ACTION=RGPD_CONSENT | Consentement accepté
+2026-03-13 11:34:49 | INFO | USER=admin | ACTION=PAGE_VIEW | Visualisations
+2026-03-13 11:35:11 | INFO | USER=admin | ACTION=LOGOUT | 
+2026-03-13 11:35:43 | INFO | USER=admin | ACTION=LOGIN | Authentification réussie
+2026-03-13 11:35:58 | INFO | USER=admin | ACTION=RGPD_CONSENT | Consentement accepté
+2026-03-13 11:36:21 | INFO | USER=admin | ACTION=PAGE_VIEW | Visualisations
+2026-03-13 11:38:09 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:38:48 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:38:54 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:39:09 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:39:12 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:39:32 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:39:32 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:39:46 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:39:48 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:39:51 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:39:53 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:39:58 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:40:00 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:40:02 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:40:03 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:40:05 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:40:08 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:40:10 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:47:37 | INFO | USER=admin | ACTION=PAGE_VIEW | Visualisations
+2026-03-13 11:51:06 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 11:51:26 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 12:06:50 | INFO | USER=admin | ACTION=LOGIN | Authentification réussie
+2026-03-13 12:06:58 | INFO | USER=admin | ACTION=RGPD_CONSENT | Consentement accepté
+2026-03-13 12:07:10 | INFO | USER=admin | ACTION=PAGE_VIEW | Visualisations
+2026-03-13 12:08:34 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 12:16:19 | INFO | USER=admin | ACTION=LOGIN | Authentification réussie
+2026-03-13 12:16:26 | INFO | USER=admin | ACTION=RGPD_CONSENT | Consentement accepté
+2026-03-13 12:16:29 | INFO | USER=admin | ACTION=PAGE_VIEW | Visualisations
+2026-03-13 12:17:05 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 12:17:40 | INFO | USER=admin | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 12:17:46 | INFO | USER=admin | ACTION=LOGOUT | 
+2026-03-13 12:18:45 | INFO | USER=demo | ACTION=LOGIN | Authentification réussie
+2026-03-13 12:18:55 | INFO | USER=demo | ACTION=PAGE_VIEW | Visualisations
+2026-03-13 12:19:04 | INFO | USER=demo | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 12:19:41 | INFO | USER=demo | ACTION=RGPD_CONSENT | Consentement accepté
+2026-03-13 12:19:47 | INFO | USER=demo | ACTION=PAGE_VIEW | Visualisations
+2026-03-13 12:19:53 | INFO | USER=demo | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 12:20:10 | INFO | USER=demo | ACTION=PAGE_VIEW | Estimation_frais
+2026-03-13 12:20:10 | INFO | USER=demo | ACTION=PAGE_VIEW | Estimation_frais

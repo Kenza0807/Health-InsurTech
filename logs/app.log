@@ -1,0 +1,15 @@
+2026-03-13 11:32:56 | INFO | Connexion réussie pour 'admin'
+2026-03-13 11:35:43 | INFO | Connexion réussie pour 'admin'
+2026-03-13 11:38:54 | INFO | PREDICTION | USER=admin | age=35 bmi=25.0 fumeur=yes enfants=0 => 24752.60 EUR
+2026-03-13 11:38:54 | INFO | Estimation sauvegardée: 88245848 = 24753€
+2026-03-13 11:39:12 | INFO | PREDICTION | USER=admin | age=35 bmi=25.0 fumeur=no enfants=0 => 10123.48 EUR
+2026-03-13 11:39:12 | INFO | Estimation sauvegardée: 6fa1e84d = 10123€
+2026-03-13 11:40:05 | INFO | PREDICTION | USER=admin | age=96 bmi=38.4 fumeur=no enfants=0 => 23410.43 EUR
+2026-03-13 11:40:05 | INFO | Estimation sauvegardée: ccbe1127 = 23410€
+2026-03-13 11:40:10 | INFO | PREDICTION | USER=admin | age=96 bmi=38.4 fumeur=yes enfants=0 => 38039.55 EUR
+2026-03-13 11:40:10 | INFO | Estimation sauvegardée: 4b1e44e6 = 38040€
+2026-03-13 12:06:50 | INFO | Connexion réussie pour 'admin'
+2026-03-13 12:16:19 | INFO | Connexion réussie pour 'admin'
+2026-03-13 12:17:40 | INFO | PREDICTION | USER=admin | age=35 bmi=25.0 fumeur=no enfants=0 => 10123.48 EUR
+2026-03-13 12:17:58 | WARNING | Échec de connexion pour 'demo'
+2026-03-13 12:18:45 | INFO | Connexion réussie pour 'demo'

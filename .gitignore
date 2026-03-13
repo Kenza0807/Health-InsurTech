@@ -1,11 +1,6 @@
 # Secrets et configuration locale
 .streamlit/secrets.toml
 
-# Données personnelles (RGPD)
-data/raw/
-data/processed/
-data/estimations.csv
-logs/
 
 # Python
 __pycache__/

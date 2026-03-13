@@ -1,0 +1,6 @@
+id_estimation,date_heure,utilisateur,age,sexe,bmi,enfants,fumeur,region,mutuelle,estimation_eur,intervalle_bas,intervalle_haut,r2_modele,consentement_rgpd
+88245848,2026-03-13 11:38:54,admin,35,male,25.0,0,yes,Auvergne-Rhone-Alpes,AG2R La Mondiale,24752.6,23112.8,26392.4,0.9058,oui
+6fa1e84d,2026-03-13 11:39:12,admin,35,male,25.0,0,no,Auvergne-Rhone-Alpes,AG2R La Mondiale,10123.48,8483.68,11763.28,0.9058,oui
+ccbe1127,2026-03-13 11:40:05,admin,96,female,38.4,0,no,Auvergne-Rhone-Alpes,Groupama,23410.43,21770.63,25050.24,0.9058,oui
+4b1e44e6,2026-03-13 11:40:10,admin,96,female,38.4,0,yes,Auvergne-Rhone-Alpes,Groupama,38039.55,36399.75,39679.36,0.9058,oui
+4a30c0e0,2026-03-13 12:17:40,admin,35,male,25.0,0,no,Auvergne-Rhone-Alpes,AG2R La Mondiale,10123.48,8483.68,11763.28,0.9058,oui
