@@ -141,7 +141,6 @@ if model_ok:
     m1.metric("🎯 R² du modèle",  f"{model_r2:.3f}")
     m2.metric("📉 MAE",           f"{model_mae:,.0f} €")
     m3.metric("🔍 Méthode",       "Régression Linéaire")
-    m4.metric("✅ Explicabilité", "100%")
 
 st.markdown("<br>", unsafe_allow_html=True)
 
